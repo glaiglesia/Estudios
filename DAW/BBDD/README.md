@@ -10,8 +10,8 @@ Apuntes, resúmenes y ejercicios prácticos de **Bases de Datos** (modelado, fic
 
 Materiales disponibles en `./APUNTES` sobre los fundamentos de ficheros, bases de datos, modelos, arquitecturas y SGBD:
 
-* **Apunte extendido (./Base%20de%20Datos%20UD1-Extendida.pdf):** Temario completo con ficheros (secuenciales, acceso directo, indexados, hash y parámetros de uso), conceptos y modelos de bases de datos (jerárquico, en red, relacional, orientado a objetos y otros), tipos de BD, funciones y arquitectura de SGBD, SGBD comerciales y libres, BD centralizadas y distribuidas (y fragmentación).
-* **Apunte resumido (./Base%20de%20Datos%20UD1-Reducida.pdf):** Síntesis de la unidad centrada en ficheros (texto y binarios, organización), conceptos y estructura de una BD (esquema, tablas, registros, campos, índices, vistas), evolución y SGBD (funciones, sublenguajes SQL: DDL, DML, DCL y TCL, y tipos ofimáticos/corporativos).
+* **[Apunte extendido](./Base%20de%20Datos%20UD1-Extendida.pdf):** Temario completo con ficheros (secuenciales, acceso directo, indexados, hash y parámetros de uso), conceptos y modelos de bases de datos (jerárquico, en red, relacional, orientado a objetos y otros), tipos de BD, funciones y arquitectura de SGBD, SGBD comerciales y libres, BD centralizadas y distribuidas (y fragmentación).
+* **[Apunte resumido](./Base%20de%20Datos%20UD1-Reducida.pdf):** Síntesis de la unidad centrada en ficheros (texto y binarios, organización), conceptos y estructura de una BD (esquema, tablas, registros, campos, índices, vistas), evolución y SGBD (funciones, sublenguajes SQL: DDL, DML, DCL y TCL, y tipos ofimáticos/corporativos).
 
 ## 📑 Índice de unidades
 * **Unidad 1 — Sistemas de Almacenamiento de la Información** *(Apuntes disponibles)*
