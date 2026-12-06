@@ -7,17 +7,21 @@ Apuntes, ejercicios prácticos y proyectos desarrollados durante el Ciclo Format
 * **Frontend:** HTML5, CSS3, JavaScript
 * **Herramientas:** Git, GitHub, Visual Studio Code, IntelliJ IDEA, MySQL
 
-## 📂 Módulos por curso
+## 📂 Módulos formativos
 
 ### 1º Curso
-* **[Programación](./1-Curso/Programacion):** Fundamentos, estructuras de control, POO, colecciones y ficheros en Java.
-* **[Bases de Datos](./1-Curso/Bases-de-Datos):** Modelado E/R, diseño relacional, consultas SQL y PL/SQL.
-* **[Lenguajes de Marcas](./1-Curso/Lenguajes-de-Marcas):** HTML5 semántico, CSS3 (Flexbox/Grid), XML y JSON.
-* **[Entornos de Desarrollo](./1-Curso/Entornos-de-Desarrollo):** Control de versiones con Git, diagramas UML y pruebas de software.
-* **[Sistemas Informáticos](./1-Curso/Sistemas-Informaticos):** Administración de sistemas Linux/Windows, redes y virtualización.
+* **[PROG — Programación](./PROG):** Lógica de programación, estructuras de control, POO, colecciones y manejo de ficheros en Java.
+* **[BBDD — Bases de Datos](./BBDD):** Modelado Entidad-Relación, diseño relacional, consultas SQL y PL/SQL.
+* **[LLMM — Lenguajes de Marcas](./LLMM):** Estructura semántica con HTML5, diseño con CSS3 (Flexbox/Grid), XML y JSON.
+* **[EED — Entornos de Desarrollo](./EED):** Control de versiones con Git, diagramas UML, configuración de IDEs y pruebas de software.
+* **[SSII — Sistemas Informáticos](./SSII):** Administración de sistemas Linux/Windows, comandos Bash, redes y virtualización.
+* **[FOL — Formación y Orientación Laboral](./FOL):** Derechos y deberes laborales, contratación, prevención de riesgos laborales (PRL) y empleabilidad.
 
 ### 2º Curso *(Próximamente)*
 * Desarrollo Web en Entorno Cliente
 * Desarrollo Web en Entorno Servidor
 * Despliegue de Aplicaciones Web
 * Diseño de Interfaces Web
+
+---
+📈 *Repositorio actualizado de forma continua conforme avanzo en los módulos.*
