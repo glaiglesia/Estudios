@@ -1,5 +1,7 @@
 # 📚 Estudios
 
+![Portada Estudios](./estudios.jpeg)
+
 Repositorio central donde organizo mis apuntes, ejercicios, prácticas y proyectos a lo largo de mi formación técnica.
 
 ## 🎯 Itinerarios formativos
