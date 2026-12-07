@@ -1,5 +1,7 @@
 # 💻 Desarrollo de Aplicaciones Web (DAW)
 
+[Portada Desarrollo de Aplicaciones Web](./daw.jpeg)
+
 Apuntes, ejercicios prácticos y proyectos desarrollados durante el Ciclo Formativo de Grado Superior en **Desarrollo de Aplicaciones Web**.
 
 ## 🛠️ Stack tecnológico
