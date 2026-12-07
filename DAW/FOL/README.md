@@ -1,5 +1,7 @@
 # 💼 Formación y Orientación Laboral (1º DAW)
 
+![Portada Formación y Orientación Laboral](./fol.jpeg)
+
 Apuntes, casos prácticos y recursos sobre derechos y deberes laborales, contratación, prevención de riesgos laborales (PRL) e inserción profesional.
 
 ## 📑 Índice de contenidos
