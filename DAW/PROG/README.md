@@ -1,5 +1,7 @@
 # ☕ Programación (1º DAW)
 
+![Portada Programación](./prog.jpeg)
+
 Ejercicios y prácticas de lógica de programación y desarrollo en **Java**.
 
 ## 📑 Índice de contenidos
