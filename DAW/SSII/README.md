@@ -1,5 +1,7 @@
 # 🖥️ Sistemas Informáticos (1º DAW)
 
+![Portada Sistemas Informáticos](./ssii.jpeg)
+
 Administración básica de sistemas operativos (**Linux / Windows**), scripting y configuración de redes.
 
 ## 📑 Índice de contenidos
