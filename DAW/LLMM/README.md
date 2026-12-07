@@ -1,4 +1,6 @@
-# 🌐 Lenguajes de Marcas y Sistemas de Gestión de Información (1º DAW)
+# 🌐 Lenguajes de Marcas (1º DAW)
+
+![Portada Lenguajes de Marcas](./llmm.jpeg)
 
 Maquetación web con **HTML5**, estilos con **CSS3** e intercambio de datos con **XML / JSON**.
 
