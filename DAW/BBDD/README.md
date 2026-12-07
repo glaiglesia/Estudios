@@ -1,5 +1,7 @@
 # 🗄️ Bases de Datos (1º DAW)
 
+![Portada Bases de Datos](./bbdd.jpeg)
+
 Apuntes, resúmenes y ejercicios prácticos de **Bases de Datos** (modelado, ficheros, SGBD y SQL).
 
 ## 📂 Organización de la asignatura
