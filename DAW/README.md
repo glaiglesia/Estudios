@@ -15,7 +15,7 @@ Apuntes, ejercicios prácticos y proyectos desarrollados durante el Ciclo Format
 * **[Programación](./PROG):** Lógica de programación, estructuras de control, POO, colecciones y manejo de ficheros en Java.
 * **[Bases de Datos](./BBDD):** Modelado Entidad-Relación, diseño relacional, consultas SQL y PL/SQL.
 * **[Lenguajes de Marcas](./LLMM):** Estructura semántica con HTML5, diseño con CSS3 (Flexbox/Grid), XML y JSON.
-* **[Entornos de Desarrollo](./EED):** Control de versiones con Git, diagramas UML, configuración de IDEs y pruebas de software.
+* **[Entornos de Desarrollo](./EDD):** Control de versiones con Git, diagramas UML, configuración de IDEs y pruebas de software.
 * **[Sistemas Informáticos](./SSII):** Administración de sistemas Linux/Windows, comandos Bash, redes y virtualización.
 * **[Formación y Orientación Laboral](./FOL):** Derechos y deberes laborales, contratación, prevención de riesgos laborales (PRL) y empleabilidad.
 
